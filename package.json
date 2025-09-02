@@ -1,0 +1,27 @@
+{
+  "name": "simple-socket-io",
+  "version": "1.0.0",
+  "description": "",
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "main.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "pkg": {
+    "scripts": "main.js",
+    "targets": ["node18-macos-arm64"],
+    "assets": [
+      "index.html",
+      "public/*"
+    ]
+  },
+  "dependencies": {
+    "express": "^5.1.0",
+    "socket.io": "^4.8.1"
+  },
+  "devDependencies": {
+    "pkg": "^5.8.1"
+  }
+}
